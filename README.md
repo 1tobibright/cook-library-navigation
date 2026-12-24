@@ -4,6 +4,8 @@
 Towson University · Albert S. Cook Library  
 August 2025–May 2026
 
+**Evidence:** University project case study. The public library directory is a contextual reference, not a verified deployment of my work.
+
 ## Overview
 
 I developed a web-based navigation platform to help Towson students locate academic resources, navigate library floor maps and identify facilities within Albert S. Cook Library.
