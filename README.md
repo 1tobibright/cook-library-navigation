@@ -1,0 +1,25 @@
+# Cook Library — Digital Navigation & Resource Discovery Platform
+
+**Oluwatobi “Tobi” Bright-Awonuga**  
+Towson University · Albert S. Cook Library  
+August 2025–May 2026
+
+## Overview
+
+I developed a web-based navigation platform to help Towson students locate academic resources, navigate library floor maps and identify facilities within Albert S. Cook Library.
+
+## Project focus
+
+- Organized information around library spaces, facilities and academic resources.
+- Focused on intuitive navigation and information discovery.
+- Applied user interface and accessibility principles to improve the student experience.
+
+**Skills:** web development, information technology, user interface design, UX, digital mapping, accessibility and front-end development.
+
+## Contextual reference
+
+- [Cook Library public building directory and floor maps](https://libraries.towson.edu/using-the-libraries/building-directory)
+
+## Repository scope
+
+This is a public-facing case study. The directory link is an institutional resource and is provided for context, not as a verified link to my specific implementation. Original project source and internal university materials are not included.
